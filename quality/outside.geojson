@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6449444,
+          3.4823727
+        ]
+      },
+      "properties": {
+        "id": "way/288138764",
+        "nama": "Kebun Binatang Medan",
+        "kategori": "Ruang publik",
+        "longitude": 98.6449444,
+        "latitude": 3.4823727,
+        "batas": "Luar",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7087739,
+          3.6221883
+        ]
+      },
+      "properties": {
+        "id": "way/630061492",
+        "nama": "SD Islam Terpadu Yayasan Ummi Aida",
+        "kategori": "Pendidikan",
+        "longitude": 98.7087739,
+        "latitude": 3.6221883,
+        "batas": "Luar",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6237881,
+          3.7085389
+        ]
+      },
+      "properties": {
+        "id": "way/1456264407",
+        "nama": "SD Negeri 064996",
+        "kategori": "Pendidikan",
+        "longitude": 98.6237881,
+        "latitude": 3.7085389,
+        "batas": "Luar",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6425527,
+          3.4829802
+        ]
+      },
+      "properties": {
+        "id": "node/2916885940",
+        "nama": "Kebun Binatang",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6425527,
+        "latitude": 3.4829802,
+        "batas": "Luar",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7076682,
+          3.620401
+        ]
+      },
+      "properties": {
+        "id": "node/4346994889",
+        "nama": "STIKES Widya Husada",
+        "kategori": "Pendidikan",
+        "longitude": 98.7076682,
+        "latitude": 3.620401,
+        "batas": "Luar",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    }
+  ]
+}

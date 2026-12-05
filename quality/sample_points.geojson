@@ -1,0 +1,1305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6751853,
+          3.7366166
+        ]
+      },
+      "properties": {
+        "id": "way/1455383799",
+        "nama": "SD Negeri 060956",
+        "kategori": "Pendidikan",
+        "longitude": 98.6751853,
+        "latitude": 3.7366166,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6633571,
+          3.5850484
+        ]
+      },
+      "properties": {
+        "id": "way/1033458382",
+        "nama": "Yayasan Perguruan Raksana",
+        "kategori": "Pendidikan",
+        "longitude": 98.6633571,
+        "latitude": 3.5850484,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": true,
+        "telepon_tersedia": true,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6353627,
+          3.5858399
+        ]
+      },
+      "properties": {
+        "id": "way/550932480",
+        "nama": "Mandiri University",
+        "kategori": "Pendidikan",
+        "longitude": 98.6353627,
+        "latitude": 3.5858399,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6765003,
+          3.57416
+        ]
+      },
+      "properties": {
+        "id": "way/968045522",
+        "nama": "Picket Fence Preschool Medan",
+        "kategori": "Pendidikan",
+        "longitude": 98.6765003,
+        "latitude": 3.57416,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6820772,
+          3.7862397
+        ]
+      },
+      "properties": {
+        "id": "node/5705926423",
+        "nama": "SMK Bahari Hang Tuah",
+        "kategori": "Pendidikan",
+        "longitude": 98.6820772,
+        "latitude": 3.7862397,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6809112,
+          3.5970404
+        ]
+      },
+      "properties": {
+        "id": "way/427965153",
+        "nama": "HKBP Nomensen",
+        "kategori": "Pendidikan",
+        "longitude": 98.6809112,
+        "latitude": 3.5970404,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6929804,
+          3.5662829
+        ]
+      },
+      "properties": {
+        "id": "node/9780767332",
+        "nama": "Sekolah Menengah Pertama Parulian",
+        "kategori": "Pendidikan",
+        "longitude": 98.6929804,
+        "latitude": 3.5662829,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6861494,
+          3.5869425
+        ]
+      },
+      "properties": {
+        "id": "node/3908448628",
+        "nama": "Perguruan Kristen Budi Murni 3",
+        "kategori": "Pendidikan",
+        "longitude": 98.6861494,
+        "latitude": 3.5869425,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6901132,
+          3.5911014
+        ]
+      },
+      "properties": {
+        "id": "node/9801839003",
+        "nama": "Steam Education Centre",
+        "kategori": "Pendidikan",
+        "longitude": 98.6901132,
+        "latitude": 3.5911014,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7311234,
+          3.5954053
+        ]
+      },
+      "properties": {
+        "id": "node/4548009824",
+        "nama": "SD Negeri 064974",
+        "kategori": "Pendidikan",
+        "longitude": 98.7311234,
+        "latitude": 3.5954053,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6701676,
+          3.622536
+        ]
+      },
+      "properties": {
+        "id": "node/4364990392",
+        "nama": "Puskesmas Pulo Brayan",
+        "kategori": "Kesehatan",
+        "longitude": 98.6701676,
+        "latitude": 3.622536,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6887422,
+          3.5595022
+        ]
+      },
+      "properties": {
+        "id": "node/9800614518",
+        "nama": "Heavenly Look Clinic",
+        "kategori": "Kesehatan",
+        "longitude": 98.6887422,
+        "latitude": 3.5595022,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6786574,
+          3.6069622
+        ]
+      },
+      "properties": {
+        "id": "way/636709546",
+        "nama": "Bambu Dua Clinic",
+        "kategori": "Kesehatan",
+        "longitude": 98.6786574,
+        "latitude": 3.6069622,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6129669,
+          3.578568
+        ]
+      },
+      "properties": {
+        "id": "way/784716981",
+        "nama": "Rumah Sakit Umum Bina Kasih",
+        "kategori": "Kesehatan",
+        "longitude": 98.6129669,
+        "latitude": 3.578568,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.689178,
+          3.5593709
+        ]
+      },
+      "properties": {
+        "id": "way/961455476",
+        "nama": "Teratai Medical Centre",
+        "kategori": "Kesehatan",
+        "longitude": 98.689178,
+        "latitude": 3.5593709,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6645225,
+          3.7175504
+        ]
+      },
+      "properties": {
+        "id": "node/13691709633",
+        "nama": "Klink Romauli ZR",
+        "kategori": "Kesehatan",
+        "longitude": 98.6645225,
+        "latitude": 3.7175504,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6458352,
+          3.6111807
+        ]
+      },
+      "properties": {
+        "id": "node/9776349927",
+        "nama": "Klinik Pratama Sikes Yonzipur",
+        "kategori": "Kesehatan",
+        "longitude": 98.6458352,
+        "latitude": 3.6111807,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6729898,
+          3.6963911
+        ]
+      },
+      "properties": {
+        "id": "way/1040558132",
+        "nama": "RSU Delima",
+        "kategori": "Kesehatan",
+        "longitude": 98.6729898,
+        "latitude": 3.6963911,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6720442,
+          3.5992254
+        ]
+      },
+      "properties": {
+        "id": "way/1018228965",
+        "nama": "Rumah Sakit Putri Hijau",
+        "kategori": "Kesehatan",
+        "longitude": 98.6720442,
+        "latitude": 3.5992254,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6504569,
+          3.5367632
+        ]
+      },
+      "properties": {
+        "id": "way/959706645",
+        "nama": "Klinik Medica",
+        "kategori": "Kesehatan",
+        "longitude": 98.6504569,
+        "latitude": 3.5367632,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.679854,
+          3.591048
+        ]
+      },
+      "properties": {
+        "id": "node/7913372797",
+        "nama": "Medan",
+        "kategori": "Transportasi",
+        "longitude": 98.679854,
+        "latitude": 3.591048,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.626947,
+          3.5924213
+        ]
+      },
+      "properties": {
+        "id": "node/4310441891",
+        "nama": "Sempati Star Pool Bus Aceh",
+        "kategori": "Transportasi",
+        "longitude": 98.626947,
+        "latitude": 3.5924213,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7029334,
+          3.5385329
+        ]
+      },
+      "properties": {
+        "id": "way/631930722",
+        "nama": "PO Medan Jaya Harjosari II",
+        "kategori": "Transportasi",
+        "longitude": 98.7029334,
+        "latitude": 3.5385329,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.695727,
+          3.5674558
+        ]
+      },
+      "properties": {
+        "id": "way/670863686",
+        "nama": "HALTE",
+        "kategori": "Transportasi",
+        "longitude": 98.695727,
+        "latitude": 3.5674558,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6770067,
+          3.5919491
+        ]
+      },
+      "properties": {
+        "id": "node/4271280570",
+        "nama": "Lapangan Merdeka",
+        "kategori": "Transportasi",
+        "longitude": 98.6770067,
+        "latitude": 3.5919491,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6778635,
+          3.5682821
+        ]
+      },
+      "properties": {
+        "id": "node/797213042",
+        "nama": "Airport Arrivals",
+        "kategori": "Transportasi",
+        "longitude": 98.6778635,
+        "latitude": 3.5682821,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7181893,
+          3.5391183
+        ]
+      },
+      "properties": {
+        "id": "node/12299728929",
+        "nama": "Terminal amplas",
+        "kategori": "Transportasi",
+        "longitude": 98.7181893,
+        "latitude": 3.5391183,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6270549,
+          3.5920999
+        ]
+      },
+      "properties": {
+        "id": "node/4908742230",
+        "nama": "Medan-Banda Aceh",
+        "kategori": "Transportasi",
+        "longitude": 98.6270549,
+        "latitude": 3.5920999,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6772142,
+          3.7353472
+        ]
+      },
+      "properties": {
+        "id": "node/5352333122",
+        "nama": "Labuan",
+        "kategori": "Transportasi",
+        "longitude": 98.6772142,
+        "latitude": 3.7353472,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7182474,
+          3.5391556
+        ]
+      },
+      "properties": {
+        "id": "node/2170570714",
+        "nama": "Terminal Terpadu Amplas",
+        "kategori": "Transportasi",
+        "longitude": 98.7182474,
+        "latitude": 3.5391556,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6786049,
+          3.5903817
+        ]
+      },
+      "properties": {
+        "id": "way/28896327",
+        "nama": "Lapangan Merdeka",
+        "kategori": "Ruang publik",
+        "longitude": 98.6786049,
+        "latitude": 3.5903817,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6765074,
+          3.7346221
+        ]
+      },
+      "properties": {
+        "id": "way/1040760661",
+        "nama": "Taman Tugu Labuhan",
+        "kategori": "Ruang publik",
+        "longitude": 98.6765074,
+        "latitude": 3.7346221,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6692574,
+          3.5762756
+        ]
+      },
+      "properties": {
+        "id": "way/427989426",
+        "nama": "Taman Beringin",
+        "kategori": "Ruang publik",
+        "longitude": 98.6692574,
+        "latitude": 3.5762756,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6839714,
+          3.5558436
+        ]
+      },
+      "properties": {
+        "id": "way/1057832141",
+        "nama": "Avros Education Park",
+        "kategori": "Ruang publik",
+        "longitude": 98.6839714,
+        "latitude": 3.5558436,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6567328,
+          3.5668871
+        ]
+      },
+      "properties": {
+        "id": "way/1330877388",
+        "nama": "TAMAN RUSA USU",
+        "kategori": "Ruang publik",
+        "longitude": 98.6567328,
+        "latitude": 3.5668871,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6812787,
+          3.6235062
+        ]
+      },
+      "properties": {
+        "id": "way/337026960",
+        "nama": "Lapangan Gajah Mada",
+        "kategori": "Ruang publik",
+        "longitude": 98.6812787,
+        "latitude": 3.6235062,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.659527,
+          3.530818
+        ]
+      },
+      "properties": {
+        "id": "way/549181776",
+        "nama": "Taman Cadika Pramuka",
+        "kategori": "Ruang publik",
+        "longitude": 98.659527,
+        "latitude": 3.530818,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6801745,
+          3.609701
+        ]
+      },
+      "properties": {
+        "id": "way/674862364",
+        "nama": "Taman Lingkaran Biru",
+        "kategori": "Ruang publik",
+        "longitude": 98.6801745,
+        "latitude": 3.609701,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6766691,
+          3.576461
+        ]
+      },
+      "properties": {
+        "id": "relation/7148314",
+        "nama": "Taman Ahmad Yani",
+        "kategori": "Ruang publik",
+        "longitude": 98.6766691,
+        "latitude": 3.576461,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6650877,
+          3.6152531
+        ]
+      },
+      "properties": {
+        "id": "way/1446646603",
+        "nama": "Taman Kompleks Perumahan Pegawai Pemdasu",
+        "kategori": "Ruang publik",
+        "longitude": 98.6650877,
+        "latitude": 3.6152531,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6840526,
+          3.5749256
+        ]
+      },
+      "properties": {
+        "id": "way/427989433",
+        "nama": "Meriam Puntung",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6840526,
+        "latitude": 3.5749256,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6823629,
+          3.5820045
+        ]
+      },
+      "properties": {
+        "id": "way/961812423",
+        "nama": "Museum Uang Sumatera",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6823629,
+        "latitude": 3.5820045,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6962956,
+          3.5679356
+        ]
+      },
+      "properties": {
+        "id": "node/577447488",
+        "nama": "Museum Daerah Sumatera Utara",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6962956,
+        "latitude": 3.5679356,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6780933,
+          3.5885323
+        ]
+      },
+      "properties": {
+        "id": "way/289694858",
+        "nama": "PT PP London Sumatera",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6780933,
+        "latitude": 3.5885323,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": true,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6677098,
+          3.5791574
+        ]
+      },
+      "properties": {
+        "id": "way/1124812637",
+        "nama": "Rahmat International Wildlife Museum and Gallery",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6677098,
+        "latitude": 3.5791574,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": true,
+        "jam_tersedia": true,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6696588,
+          3.614481
+        ]
+      },
+      "properties": {
+        "id": "node/12149214099",
+        "nama": "Galeri Sejarah Tionghoa Sumut",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6696588,
+        "latitude": 3.614481,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6435736,
+          3.5682311
+        ]
+      },
+      "properties": {
+        "id": "way/629435481",
+        "nama": "RAZ MUSEUM & GALLERY",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6435736,
+        "latitude": 3.5682311,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": true,
+        "website_tersedia": false,
+        "telepon_tersedia": true,
+        "jam_tersedia": true,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6929169,
+          3.5649809
+        ]
+      },
+      "properties": {
+        "id": "way/267157749",
+        "nama": "Monumen Pahlawan Nasional Sisingamangaraja",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6929169,
+        "latitude": 3.5649809,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6392775,
+          3.7037922
+        ]
+      },
+      "properties": {
+        "id": "node/9649280393",
+        "nama": "Bambu Ungu Resto",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6392775,
+        "latitude": 3.7037922,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6506764,
+          3.7585824
+        ]
+      },
+      "properties": {
+        "id": "node/9583035185",
+        "nama": "Ekowisata Mangrove Sicanang",
+        "kategori": "Wisata & budaya",
+        "longitude": 98.6506764,
+        "latitude": 3.7585824,
+        "batas": "Dalam",
+        "id_ganda": false,
+        "koordinat_sama": false,
+        "geometri_valid": true,
+        "alamat_tersedia": false,
+        "website_tersedia": false,
+        "telepon_tersedia": false,
+        "jam_tersedia": false,
+        "tipe_posisi": "node / tidak dicatat"
+      }
+    }
+  ]
+}

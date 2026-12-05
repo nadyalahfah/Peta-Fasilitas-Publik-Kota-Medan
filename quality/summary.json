@@ -1,0 +1,113 @@
+{
+  "total": 693,
+  "boundary_records": 21,
+  "boundary_provisional": true,
+  "inside": 688,
+  "outside": 5,
+  "categories": {
+    "Pendidikan": 456,
+    "Ruang publik": 23,
+    "Kesehatan": 166,
+    "Wisata & budaya": 28,
+    "Transportasi": 20
+  },
+  "duplicate_id_excess": 0,
+  "duplicate_coordinate_excess": 1,
+  "valid_geometry": 693,
+  "completeness": {
+    "nama": 693,
+    "kategori": 693,
+    "id": 693,
+    "alamat_tersedia": 101,
+    "website_tersedia": 36,
+    "telepon_tersedia": 22,
+    "jam_tersedia": 14
+  },
+  "sample_count": 50,
+  "sample_categories": {
+    "Pendidikan": 10,
+    "Kesehatan": 10,
+    "Transportasi": 10,
+    "Ruang publik": 10,
+    "Wisata & budaya": 10
+  },
+  "rmse": null,
+  "ce90": null,
+  "oa": null,
+  "kappa": null,
+  "classification_sample_count": 0,
+  "candidate_position_comparison": {
+    "n": 2,
+    "rmse_x": 724.254737217483,
+    "rmse_y": 1663.2700836325275,
+    "rmse_2d": 1814.1147415444593,
+    "p90_empirical": 2565.470635140879,
+    "mean_dx": 521.8379298187792,
+    "mean_dy": 1175.813713486772
+  },
+  "verified_position_count": 0,
+  "verified_position_metrics": null,
+  "classification_metrics": {
+    "n": 0,
+    "categories": [
+      "Pendidikan",
+      "Kesehatan",
+      "Transportasi",
+      "Ruang publik",
+      "Wisata & budaya"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "oa_sample": null,
+    "pa": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ua": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "kappa": null
+  }
+}

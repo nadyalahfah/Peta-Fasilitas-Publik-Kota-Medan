@@ -1,0 +1,51 @@
+﻿id,nama,kategori,longitude,latitude,batas,id_ganda,koordinat_sama,geometri_valid,alamat_tersedia,website_tersedia,telepon_tersedia,jam_tersedia,tipe_posisi,ref_lon,ref_lat,ref_source,ref_date,same_target,ref_accuracy_m,review_status
+way/1455383799,SD Negeri 060956,Pendidikan,98.6751853,3.7366166,Dalam,False,False,True,True,False,False,False,center,98.6844,3.7579,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10257969,2026-11-26 (tanggal akses; tanggal pengukuran tidak tersedia),unknown,,candidate
+way/1033458382,Yayasan Perguruan Raksana,Pendidikan,98.6633571,3.5850484,Dalam,False,False,True,True,True,True,False,center,,,,,,,pending
+way/550932480,Mandiri University,Pendidikan,98.6353627,3.5858399,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/968045522,Picket Fence Preschool Medan,Pendidikan,98.6765003,3.57416,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+node/5705926423,SMK Bahari Hang Tuah,Pendidikan,98.6820772,3.7862397,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+way/427965153,HKBP Nomensen,Pendidikan,98.6809112,3.5970404,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+node/9780767332,Sekolah Menengah Pertama Parulian,Pendidikan,98.6929804,3.5662829,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/3908448628,Perguruan Kristen Budi Murni 3,Pendidikan,98.6861494,3.5869425,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/9801839003,Steam Education Centre,Pendidikan,98.6901132,3.5911014,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/4548009824,SD Negeri 064974,Pendidikan,98.7311234,3.5954053,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,98.7313,3.5954,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10209884,2026-11-26 (tanggal akses; tanggal pengukuran tidak tersedia),unknown,,candidate
+node/4364990392,Puskesmas Pulo Brayan,Kesehatan,98.6701676,3.622536,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/9800614518,Heavenly Look Clinic,Kesehatan,98.6887422,3.5595022,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+way/636709546,Bambu Dua Clinic,Kesehatan,98.6786574,3.6069622,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/784716981,Rumah Sakit Umum Bina Kasih,Kesehatan,98.6129669,3.578568,Dalam,False,False,True,True,False,False,False,center,,,,,,,pending
+way/961455476,Teratai Medical Centre,Kesehatan,98.689178,3.5593709,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+node/13691709633,Klink Romauli ZR,Kesehatan,98.6645225,3.7175504,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/9776349927,Klinik Pratama Sikes Yonzipur,Kesehatan,98.6458352,3.6111807,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+way/1040558132,RSU Delima,Kesehatan,98.6729898,3.6963911,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/1018228965,Rumah Sakit Putri Hijau,Kesehatan,98.6720442,3.5992254,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/959706645,Klinik Medica,Kesehatan,98.6504569,3.5367632,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+node/7913372797,Medan,Transportasi,98.679854,3.591048,Dalam,False,False,True,True,False,False,False,node / tidak dicatat,,,,,,,pending
+node/4310441891,Sempati Star Pool Bus Aceh,Transportasi,98.626947,3.5924213,Dalam,False,False,True,True,False,False,False,node / tidak dicatat,,,,,,,pending
+way/631930722,PO Medan Jaya Harjosari II,Transportasi,98.7029334,3.5385329,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/670863686,HALTE,Transportasi,98.695727,3.5674558,Dalam,False,False,True,True,False,False,False,center,,,,,,,pending
+node/4271280570,Lapangan Merdeka,Transportasi,98.6770067,3.5919491,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/797213042,Airport Arrivals,Transportasi,98.6778635,3.5682821,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/12299728929,Terminal amplas,Transportasi,98.7181893,3.5391183,Dalam,False,False,True,True,False,False,False,node / tidak dicatat,,,,,,,pending
+node/4908742230,Medan-Banda Aceh,Transportasi,98.6270549,3.5920999,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/5352333122,Labuan,Transportasi,98.6772142,3.7353472,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/2170570714,Terminal Terpadu Amplas,Transportasi,98.7182474,3.5391556,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+way/28896327,Lapangan Merdeka,Ruang publik,98.6786049,3.5903817,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/1040760661,Taman Tugu Labuhan,Ruang publik,98.6765074,3.7346221,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/427989426,Taman Beringin,Ruang publik,98.6692574,3.5762756,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/1057832141,Avros Education Park,Ruang publik,98.6839714,3.5558436,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/1330877388,TAMAN RUSA USU,Ruang publik,98.6567328,3.5668871,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/337026960,Lapangan Gajah Mada,Ruang publik,98.6812787,3.6235062,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/549181776,Taman Cadika Pramuka,Ruang publik,98.659527,3.530818,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/674862364,Taman Lingkaran Biru,Ruang publik,98.6801745,3.609701,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+relation/7148314,Taman Ahmad Yani,Ruang publik,98.6766691,3.576461,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/1446646603,Taman Kompleks Perumahan Pegawai Pemdasu,Ruang publik,98.6650877,3.6152531,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/427989433,Meriam Puntung,Wisata & budaya,98.6840526,3.5749256,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+way/961812423,Museum Uang Sumatera,Wisata & budaya,98.6823629,3.5820045,Dalam,False,False,True,True,False,False,False,center,,,,,,,pending
+node/577447488,Museum Daerah Sumatera Utara,Wisata & budaya,98.6962956,3.5679356,Dalam,False,False,True,True,False,False,False,node / tidak dicatat,,,,,,,pending
+way/289694858,PT PP London Sumatera,Wisata & budaya,98.6780933,3.5885323,Dalam,False,False,True,False,False,False,True,center,,,,,,,pending
+way/1124812637,Rahmat International Wildlife Museum and Gallery,Wisata & budaya,98.6677098,3.5791574,Dalam,False,False,True,True,False,True,True,center,,,,,,,pending
+node/12149214099,Galeri Sejarah Tionghoa Sumut,Wisata & budaya,98.6696588,3.614481,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+way/629435481,RAZ MUSEUM & GALLERY,Wisata & budaya,98.6435736,3.5682311,Dalam,False,False,True,True,False,True,True,center,,,,,,,pending
+way/267157749,Monumen Pahlawan Nasional Sisingamangaraja,Wisata & budaya,98.6929169,3.5649809,Dalam,False,False,True,False,False,False,False,center,,,,,,,pending
+node/9649280393,Bambu Ungu Resto,Wisata & budaya,98.6392775,3.7037922,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
+node/9583035185,Ekowisata Mangrove Sicanang,Wisata & budaya,98.6506764,3.7585824,Dalam,False,False,True,False,False,False,False,node / tidak dicatat,,,,,,,pending
